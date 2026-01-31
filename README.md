@@ -1,6 +1,6 @@
 # 3D Web Starter
 
-A beginner-friendly React Three Fiber template for hackathons. Build immersive 3D web experiences with modern React patterns.
+A beginner-friendly React Three Fiber template for hackathons. Build immersive 3D web experiences with modern React patterns + Thirdweb Auth.
 
 ## Features
 
