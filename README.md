@@ -117,5 +117,5 @@ Available chains:
 - **Free CC0 GLB 3D models (direct download, no account):** [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-3d-web-starter)
 - **Three.js & React Three Fiber 3D guide:** [docs.mint.gg/guides/threejs-3d-models](https://docs.mint.gg/guides/threejs-3d-models) · [What is a GLB file?](https://docs.mint.gg/guides/what-is-a-glb-file)
 - **Generate custom GLBs from Claude, Cursor, or Codex:** [Mint MCP setup](https://docs.mint.gg/integrations/mcp)
-- **AI 3D Prompt Library & Guide:** [1,800 3D Prompts](https://mint.gg/prompts) · [Three.js Product Prompts](https://mint.gg/prompts/threejs-web-product-prompts) · [Text-to-3D Prompt Guide](https://mint.gg/guides/3d-model-prompt-guide)
+- **AI 3D Prompt Library & Guide:** [1,800 3D Prompts](https://mint.gg/prompts) · [Three.js Product Prompts](https://mint.gg/prompts/threejs-web-hero-3d-prompts) · [Text-to-3D Prompt Guide](https://mint.gg/guides/3d-model-prompt-guide)
 - **Free browser GLB tools:** [GLB Viewer](https://mint.gg/glb-viewer) · [Polygon Reducer](https://mint.gg/polygon-reducer)
