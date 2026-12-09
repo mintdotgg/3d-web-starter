@@ -108,3 +108,7 @@ Available chains:
 - [Drei GitHub](https://github.com/pmndrs/drei)
 - [Three.js Docs](https://threejs.org/docs)
 - [ThirdWeb Connect](https://portal.thirdweb.com/connect)
+- [Mint Online 3D Modeler](https://mint.gg/online-3d-modeler) — browser 3D model generation & PBR GLB export
+- [Free CC0 3D Models](https://mint.gg/free-3d-models) — 8,500+ public-domain GLB assets
+- [Mint Text to 3D API](https://mint.gg/text-to-3d-api) & [Image to 3D API](https://mint.gg/image-to-3d-api)
+- [Free Browser GLB Viewer](https://mint.gg/glb-viewer) & [glTF Validator](https://mint.gg/gltf-validator)
