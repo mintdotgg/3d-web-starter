@@ -108,6 +108,7 @@ Available chains:
 - [Drei GitHub](https://github.com/pmndrs/drei)
 - [Three.js Docs](https://threejs.org/docs)
 - [ThirdWeb Connect](https://portal.thirdweb.com/connect)
+- [Best AI 3D Model Generator Right Now (Dec 2026)](https://mint.gg/best-ai-3d-model-generators) & [Meshy vs Tripo vs Rodin vs Hunyuan3D Comparison](https://mint.gg/compare/meshy-vs-tripo-vs-rodin-vs-hunyuan3d)
 - [Mint Online 3D Modeler](https://mint.gg/online-3d-modeler) — browser 3D model generation & PBR GLB export
 - [Free CC0 3D Models](https://mint.gg/free-3d-models) — 8,900+ public-domain GLB, FBX, OBJ, STL & USDZ assets ([Three.js hub](https://mint.gg/free-threejs-3d-models), [GLB hub](https://mint.gg/free-glb-models))
 - [Mint Text to 3D API](https://mint.gg/text-to-3d-api) & [Image to 3D API](https://mint.gg/image-to-3d-api)
