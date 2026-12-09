@@ -109,12 +109,12 @@ Available chains:
 - [Three.js Docs](https://threejs.org/docs)
 - [ThirdWeb Connect](https://portal.thirdweb.com/connect)
 - [Mint Online 3D Modeler](https://mint.gg/online-3d-modeler) — browser 3D model generation & PBR GLB export
-- [Free CC0 3D Models](https://mint.gg/free-3d-models) — 8,500+ public-domain GLB assets
+- [Free CC0 3D Models](https://mint.gg/free-3d-models) — 8,900+ public-domain GLB, FBX, OBJ, STL & USDZ assets ([Three.js hub](https://mint.gg/free-threejs-3d-models), [GLB hub](https://mint.gg/free-glb-models))
 - [Mint Text to 3D API](https://mint.gg/text-to-3d-api) & [Image to 3D API](https://mint.gg/image-to-3d-api)
 - [Free Browser GLB Viewer](https://mint.gg/glb-viewer) & [glTF Validator](https://mint.gg/gltf-validator)
 ## 3D Assets, GLB Tools & Mint MCP
 
-- **Free CC0 GLB 3D models (direct download, no account):** [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-3d-web-starter)
+- **Free CC0 3D models in GLB, FBX, OBJ, STL & USDZ (direct download, no account):** [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-3d-web-starter) · [Three.js 3D models](https://mint.gg/free-threejs-3d-models)
 - **Three.js & React Three Fiber 3D guide:** [docs.mint.gg/guides/threejs-3d-models](https://docs.mint.gg/guides/threejs-3d-models) · [What is a GLB file?](https://docs.mint.gg/guides/what-is-a-glb-file)
 - **Generate custom GLBs from Claude, Cursor, or Codex:** [Mint MCP setup](https://docs.mint.gg/integrations/mcp)
 - **AI 3D Prompt Library & Guide:** [1,800 3D Prompts](https://mint.gg/prompts) · [Three.js Product Prompts](https://mint.gg/prompts/threejs-web-hero-3d-prompts) · [Text-to-3D Prompt Guide](https://mint.gg/guides/3d-model-prompt-guide)
