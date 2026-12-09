@@ -112,3 +112,9 @@ Available chains:
 - [Free CC0 3D Models](https://mint.gg/free-3d-models) — 8,500+ public-domain GLB assets
 - [Mint Text to 3D API](https://mint.gg/text-to-3d-api) & [Image to 3D API](https://mint.gg/image-to-3d-api)
 - [Free Browser GLB Viewer](https://mint.gg/glb-viewer) & [glTF Validator](https://mint.gg/gltf-validator)
+## 3D Assets, GLB Tools & Mint MCP
+
+- **Free CC0 GLB 3D models (direct download, no account):** [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-3d-web-starter)
+- **Three.js & React Three Fiber 3D guide:** [docs.mint.gg/guides/threejs-3d-models](https://docs.mint.gg/guides/threejs-3d-models) · [What is a GLB file?](https://docs.mint.gg/guides/what-is-a-glb-file)
+- **Generate custom GLBs from Claude, Cursor, or Codex:** [Mint MCP setup](https://docs.mint.gg/integrations/mcp)
+- **Free browser GLB tools:** [GLB Viewer](https://mint.gg/glb-viewer) · [Polygon Reducer](https://mint.gg/polygon-reducer)
