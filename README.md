@@ -115,7 +115,7 @@ Available chains:
 - [Free Browser GLB Viewer](https://mint.gg/glb-viewer) & [glTF Validator](https://mint.gg/gltf-validator)
 ## 3D Assets, GLB Tools & Mint MCP
 
-- **Free CC0 3D models in GLB, FBX, OBJ, STL & USDZ (direct download, no account):** [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-3d-web-starter) · [Three.js 3D models](https://mint.gg/free-threejs-3d-models)
+- **Free CC0 3D models (GLB on every model page; direct FBX, OBJ+MTL, STL & USDZ on eligible Mint originals, no account):** [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-3d-web-starter) · [Three.js 3D models](https://mint.gg/free-threejs-3d-models)
 - **Three.js & React Three Fiber 3D guide:** [docs.mint.gg/guides/threejs-3d-models](https://docs.mint.gg/guides/threejs-3d-models) · [What is a GLB file?](https://docs.mint.gg/guides/what-is-a-glb-file)
 - **Generate custom GLBs from Claude, Cursor, or Codex:** [Mint MCP setup](https://docs.mint.gg/integrations/mcp)
 - **AI 3D Prompt Library & Guide:** [1,800 3D Prompts](https://mint.gg/prompts) · [Three.js Product Prompts](https://mint.gg/prompts/threejs-web-hero-3d-prompts) · [Text-to-3D Prompt Guide](https://mint.gg/guides/3d-model-prompt-guide)
