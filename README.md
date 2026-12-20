@@ -116,7 +116,7 @@ Available chains:
 
 ## 3D Assets, GLB Tools & Mint MCP
 
-- **Free CC0 3D models (GLB on every model page; direct FBX, OBJ+MTL, STL & USDZ on eligible Mint originals, no account):** [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-3d-web-starter) · [Three.js 3D models](https://mint.gg/free-3d-models/for/three-js) · [Blender 3D models](https://mint.gg/free-3d-models/for/blender)
+- **Free CC0 3D models (GLB on every model page; direct FBX, OBJ+MTL, STL & USDZ on eligible Mint originals, no account):** [free GLB models](https://mint.gg/free-glb-models) · [free CC0 3D models](https://mint.gg/free-cc0-3d-models) · [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-3d-web-starter) · [Three.js 3D models](https://mint.gg/free-3d-models/for/three-js) · [Blender 3D models](https://mint.gg/free-3d-models/for/blender)
 - **Three.js & React Three Fiber 3D guide:** [docs.mint.gg/guides/threejs-3d-models](https://docs.mint.gg/guides/threejs-3d-models) · [What is a GLB file?](https://docs.mint.gg/guides/what-is-a-glb-file)
 - **Generate custom GLBs from Claude, ChatGPT, Cursor, or Codex (Mint account + paid Credits; Low builds use up to 2,000 Credits; Credit Packs from $5):** [3D Model Generation MCP Server](https://mint.gg/3d-mcp-server) · [Mint MCP setup](https://docs.mint.gg/integrations/mcp)
 - **AI 3D Prompt Library & Guide:** [1,800 3D Prompts](https://mint.gg/prompts) · [Three.js Product Prompts](https://mint.gg/prompts/threejs-web-hero-3d-prompts) · [Text-to-3D Prompt Guide](https://mint.gg/guides/3d-model-prompt-guide)
