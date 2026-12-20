@@ -109,14 +109,15 @@ Available chains:
 - [Three.js Docs](https://threejs.org/docs)
 - [ThirdWeb Connect](https://portal.thirdweb.com/connect)
 - [Best AI 3D Model Generator Right Now (Dec 2026)](https://mint.gg/best-ai-3d-model-generators) & [Meshy vs Tripo vs Rodin vs Hunyuan3D Comparison](https://mint.gg/compare/meshy-vs-tripo-vs-rodin-vs-hunyuan3d)
-- [Mint Online 3D Modeler](https://mint.gg/online-3d-modeler) — browser 3D model generation & PBR GLB export
-- [Free CC0 3D Models](https://mint.gg/free-3d-models) — 8,500+ public-domain 3D assets (GLB on every model page; direct FBX, OBJ+MTL, STL & USDZ on eligible Mint originals) ([Three.js hub](https://mint.gg/free-threejs-3d-models), [GLB hub](https://mint.gg/free-glb-models))
-- [Mint Text to 3D API](https://mint.gg/text-to-3d-api) & [Image to 3D API](https://mint.gg/image-to-3d-api)
-- [Free Browser GLB Viewer](https://mint.gg/glb-viewer) & [glTF Validator](https://mint.gg/gltf-validator)
+- [Online AI 3D model generator](https://mint.gg/free-ai-3d-model-generator) · [Image to 3D](https://mint.gg/free-image-to-3d) · [Text to 3D](https://mint.gg/free-text-to-3d) — browser 3D model generation & PBR GLB export (Mint account + paid Credits; Low builds use up to 2,000 Credits; Credit Packs from $5)
+- [Free CC0 3D Models](https://mint.gg/free-3d-models) — 8,500+ public-domain 3D assets (GLB on every model page; direct FBX, OBJ+MTL, STL & USDZ on eligible Mint originals, no account) ([Three.js hub](https://mint.gg/free-3d-models/for/three-js), [GLB hub](https://mint.gg/free-3d-models/format/glb))
+- [Mint Text to 3D API](https://mint.gg/text-to-3d-api) & [Image to 3D API](https://mint.gg/image-to-3d-api) (Mint account + paid Credits; Low builds use up to 2,000 Credits; Credit Packs from $5)
+- Free local browser tools (no upload, no account): [Online 3D Viewer](https://mint.gg/3d-viewer) · [GLB to FBX Converter](https://mint.gg/glb-to-fbx) · [glTF Validator](https://mint.gg/gltf-validator)
+
 ## 3D Assets, GLB Tools & Mint MCP
 
-- **Free CC0 3D models (GLB on every model page; direct FBX, OBJ+MTL, STL & USDZ on eligible Mint originals, no account):** [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-3d-web-starter) · [Three.js 3D models](https://mint.gg/free-threejs-3d-models)
+- **Free CC0 3D models (GLB on every model page; direct FBX, OBJ+MTL, STL & USDZ on eligible Mint originals, no account):** [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-3d-web-starter) · [Three.js 3D models](https://mint.gg/free-3d-models/for/three-js) · [Blender 3D models](https://mint.gg/free-3d-models/for/blender)
 - **Three.js & React Three Fiber 3D guide:** [docs.mint.gg/guides/threejs-3d-models](https://docs.mint.gg/guides/threejs-3d-models) · [What is a GLB file?](https://docs.mint.gg/guides/what-is-a-glb-file)
-- **Generate custom GLBs from Claude, Cursor, or Codex:** [Mint MCP setup](https://docs.mint.gg/integrations/mcp)
+- **Generate custom GLBs from Claude, ChatGPT, Cursor, or Codex (Mint account + paid Credits; Low builds use up to 2,000 Credits; Credit Packs from $5):** [3D Model Generation MCP Server](https://mint.gg/3d-mcp-server) · [Mint MCP setup](https://docs.mint.gg/integrations/mcp)
 - **AI 3D Prompt Library & Guide:** [1,800 3D Prompts](https://mint.gg/prompts) · [Three.js Product Prompts](https://mint.gg/prompts/threejs-web-hero-3d-prompts) · [Text-to-3D Prompt Guide](https://mint.gg/guides/3d-model-prompt-guide)
-- **Free browser GLB tools:** [GLB Viewer](https://mint.gg/glb-viewer) · [Polygon Reducer](https://mint.gg/polygon-reducer)
+- **Free browser GLB tools (local, no upload):** [Online 3D Viewer](https://mint.gg/3d-viewer) · [GLB to FBX Converter](https://mint.gg/glb-to-fbx) · [Polygon Reducer](https://mint.gg/polygon-reducer)
