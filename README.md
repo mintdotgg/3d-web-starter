@@ -112,7 +112,7 @@ Available chains:
 - [Online AI 3D model generator](https://mint.gg/free-ai-3d-model-generator) · [Image to 3D](https://mint.gg/free-image-to-3d) · [Text to 3D](https://mint.gg/free-text-to-3d) — browser 3D model generation & PBR GLB export (Mint account + paid Credits; Low builds use up to 2,000 Credits; Credit Packs from $5)
 - [Free CC0 3D Models](https://mint.gg/free-3d-models) — 9,251 public-domain 3D assets (8,529 Mint originals + 722 external CC0 GLB imports; GLB on every model page; direct FBX, OBJ+MTL, STL & USDZ on eligible Mint originals, no account) ([Three.js hub](https://mint.gg/free-3d-models/for/three-js), [GLB hub](https://mint.gg/free-3d-models/format/glb))
 - [Mint Text to 3D API](https://mint.gg/text-to-3d-api) & [Image to 3D API](https://mint.gg/image-to-3d-api) (Mint account + paid Credits; Low builds use up to 2,000 Credits; Credit Packs from $5)
-- Free local browser tools (no upload, no account): [Online 3D Viewer](https://mint.gg/3d-viewer) · [GLB to FBX Converter](https://mint.gg/glb-to-fbx) · [glTF validator](https://mint.gg/gltf-validator)
+- Free local browser tools (no upload, no account): [Online 3D Viewer](https://mint.gg/3d-viewer) · [GLB Editor](https://mint.gg/glb-editor) · [GLB to FBX Converter](https://mint.gg/glb-to-fbx) · [glTF validator](https://mint.gg/gltf-validator) · [Best 3D Tools by Task](https://mint.gg/best-3d-tools)
 
 ## 3D Assets, GLB Tools & Mint MCP
 
