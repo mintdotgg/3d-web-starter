@@ -114,6 +114,19 @@ Available chains:
 - [Mint Text to 3D API](https://mint.gg/text-to-3d-api) & [Image to 3D API](https://mint.gg/image-to-3d-api) (Mint account + paid Credits; Low builds use up to 2,000 Credits; Credit Packs from $5)
 - Free local browser tools (no upload, no account): [Online 3D Viewer](https://mint.gg/3d-viewer) · [GLB Editor](https://mint.gg/glb-editor) · [GLB to FBX Converter](https://mint.gg/glb-to-fbx) · [glTF validator](https://mint.gg/gltf-validator) · [Best 3D Tools by Task](https://mint.gg/best-3d-tools)
 
+## Search Free CC0 GLBs from Your AI Assistant
+
+[Connect Mint’s free 3D library](https://mcp.mint.gg/?utm_source=github.com&utm_medium=readme&utm_campaign=web_starter_mcp#free-library) in Claude, Cursor, VS Code, or Codex to search 700+ human-made and scanned CC0 GLB models with no Mint account or Credits:
+
+```sh
+claude mcp add --transport http --scope user mint-library https://mcp.mint.gg/mcp/library
+codex mcp add mint-library --url https://mcp.mint.gg/mcp/library
+```
+
+> Find three low-poly pine trees with at most 1,000 triangles in Mint's free library. Preview the lightest one and give me its GLB download link.
+
+For direct MCP setup, use Streamable HTTP (`POST`) at `https://mcp.mint.gg/mcp/library`. Call `search_free_3d_models` with `{"query":"pine tree","max_triangles":1000,"limit":3}`, then pass a returned `slug` to `show_free_3d_model` (`related` results are alternatives). Custom AI generation uses `https://mcp.mint.gg/mcp` with a Mint account and paid Credits.
+
 ## 3D Assets, GLB Tools & Mint MCP
 
 - **Free CC0 3D models (GLB on every model page; direct FBX, OBJ+MTL, STL & USDZ on eligible Mint originals, no account):** [free GLB models](https://mint.gg/free-glb-models) · [free CC0 3D models](https://mint.gg/free-cc0-3d-models) · [low poly 3D models](https://mint.gg/free-low-poly-3d-models) · [mint.gg/free-3d-models](https://mint.gg/free-3d-models?ref=github-3d-web-starter) · [Three.js 3D models](https://mint.gg/free-3d-models/for/three-js) · [Blender 3D models](https://mint.gg/free-3d-models/for/blender)
